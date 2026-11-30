@@ -11,5 +11,9 @@ export function laddaKorg(): KorgRad[] {
   if (text === null) {
     return [];
   }
-  return JSON.parse(text);
+  try {
+    return JSON.parse(text);
+  } catch {
+    return [];
+  }
 }
