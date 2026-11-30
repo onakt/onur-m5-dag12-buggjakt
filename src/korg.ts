@@ -3,11 +3,18 @@ import type { Ratt, KorgRad } from "./typer";
 // Korgen är en lista av { id, antal }. Funktionerna ska inte ändra listan de får in, utan ge tillbaka en ny.
 
 export function laggTill(korg: KorgRad[], id: number | string): KorgRad[] {
-  const finns = korg.find((rad) => rad.id === id);
-  if (finns) {
-    return korg.map((rad) => (rad.id === id ? { ...rad, antal: rad.antal + 1 } : rad));
+  // konvertera id till number
+  const rattId = Number(id);
+
+  // Kontrollera att ID är ett positivt heltal
+  if (!Number.isInteger(rattId) || rattId <= 0) {
+    return korg;
   }
-  return [...korg, { id, antal: 1 }];
+  const finns = korg.find((rad) => rad.id === rattId);
+  if (finns) {
+    return korg.map((rad) => (rad.id === rattId ? { ...rad, antal: rad.antal + 1 } : rad));
+  }
+  return [...korg, { id: rattId, antal: 1 }];
 }
 
 export function taBort(korg: KorgRad[], id: number | string): KorgRad[] {
