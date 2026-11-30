@@ -18,9 +18,8 @@ export function laggTill(korg: KorgRad[], id: number | string): KorgRad[] {
 }
 
 export function taBort(korg: KorgRad[], id: number | string): KorgRad[] {
-  const index = korg.findIndex((rad) => rad.id === Number(id));
-  korg.splice(index, 1);
-  return korg;
+  // returnera en ny lista utan rätten med ID:t
+  return korg.filter((rad) => rad.id !== Number(id));
 }
 
 export function totalPris(korg: KorgRad[], meny: Ratt[]): number {
