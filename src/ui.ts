@@ -27,6 +27,7 @@ export function visaKorg(container: HTMLElement, korg: KorgRad[], meny: Ratt[], 
   let html = "<ul>";
   for (const rad of korg) {
     const ratt = meny.find((r) => r.id === rad.id);
+
     if (ratt) {
       html += `<li>${rad.antal} × ${ratt.namn} <button type="button" class="ta-bort" data-id="${rad.id}" aria-label="Ta bort ${ratt.namn}">Ta bort</button></li>`;
     }

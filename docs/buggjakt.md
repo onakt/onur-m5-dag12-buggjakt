@@ -18,7 +18,7 @@ Tid start: 13:21  Tid slut: 13:40
 Antal buggar jag hittade i omgång 1: 7
 
 ## Omgång 2: läs koden (20 minuter)
-Tid start: 1355  Tid slut: 
+Tid start: 13:55  Tid slut: 14:20
 
 | # | Symptom eller misstanke | Fil och rad | Bekräftat med test eller DevTools? | Rättad? |
 |---|---|---|---|---|
@@ -39,9 +39,18 @@ Vilka metoder fungerade bäst? (Rödgröna tester? Console? Network? Läsa koden
 ## Ett test per bugg
 Pekar på vilket test i src/tests-egna.ts som visar varje bugg (rött före, grönt efter):
 
-| # | Test |
-|---|---|
-| 1 | |
+Vissa buggar som jag har listat i tabellerna testas redan i test.ts. Jag har valt att inte skriva egna tester för dessa, men rättar dem och beskriver det i commits.
+
+| Omgång | Bugg# | Test |
+|---|---|---|
+|1 & 2| 1 |filtrera: bara vegetariskt visar endast vegetariska rätter|
+|1| 2 |visaKorg: kundens kommentar visas som vanlig text|
+|2| 3 |totalPris: beräknar priset för rätter|
+|2| 3 |visaKorg: visar totalsumman för korgen|
+|1| 3 |laggTill: hantera ID som en sträng|
+|1| 7 |visaMeny: bilder som visas i menyn har en alt-text|
+|2| 4 |laddaKorg: hanterar trasig JSON-data|
+|2| 5 |visaKorg: ska visa rätter även om id i laggTill skickas som string|
 
 ## Reflektion
 Vilken bugg var svårast att hitta, och varför? Vilken hade du aldrig hittat utan verktyg?

@@ -59,6 +59,14 @@ En bugg, ett test, en commit. Skriv commit-meddelanden som beskriver felet, inte
 
 Öppna `docs/KVALITETSLISTA.md` och gå igenom den för appen. Kör Lighthouse (F12, Lighthouse, Mobile) före och efter dina rättningar och fyll i tabellen. Åtgärda det som är billigt att åtgärda, och skriv ner vad du lämnar och varför.
 
+| Lighthouse | Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|---|
+|Före|92|91|96|75|
+|Efter|||||
+
+Det som jag åtgärdar och som är billigt är att lägga till meta description och att lägga till alt-text till bilderna.
+Den klagar på att robots.txt inte fungerar som den ska för crawling. Det är inget som vi gått igenom och jag väljer därför att lämna det.
+
 ### Steg 7. Räkna och reflektera
 
 Fyll i sammanställningen i `docs/buggjakt.md`: hur många hittade du i omgång 1 och hur många i omgång 2. Vilka buggar hade du aldrig hittat utan ett verktyg? Skriv reflektionen.
