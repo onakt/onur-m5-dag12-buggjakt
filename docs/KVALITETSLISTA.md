@@ -38,10 +38,10 @@ Kör Lighthouse (F12, fliken Lighthouse, läge *Navigation*, *Mobile*) och fyll 
 
 | Kategori | Poäng före | Poäng efter | Mål |
 |---|---|---|---|
-| Performance | | | 90+ |
-| Accessibility | | | 95+ |
-| Best Practices | | | 95+ |
-| SEO | | | 90+ |
+| Performance |92| | 90+ |
+| Accessibility |91| | 95+ |
+| Best Practices |96| | 95+ |
+| SEO |75| | 90+ |
 
 Vad var det viktigaste Lighthouse hittade, och vad gjorde du åt det?
 

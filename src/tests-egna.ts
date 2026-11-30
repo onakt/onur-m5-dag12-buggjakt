@@ -14,9 +14,9 @@ import { laddaKorg } from "./lagring";
 // För tester som rör DOM: skapa element med document.createElement i testet.
 // För localStorage: localStorage.setItem("kafe-korg", "{trasig") och kontrollera att laddaKorg() inte kraschar.
 const meny: Ratt[] = [
-  { id: 1, namn: "Bulle", pris: 35, kategori: "bakverk", vegetarisk: true, bild: "./images/bulle.svg" },
-  { id: 2, namn: "Kaffe", pris: 32.5, kategori: "dryck", vegetarisk: true, bild: "./images/kaffe.svg" },
-  { id: 3, namn: "Macka", pris: 59, kategori: "lunch", vegetarisk: false, bild: "./images/smorgas.svg" },
+    { id: 1, namn: "Bulle", pris: 35, kategori: "bakverk", vegetarisk: true, bild: "./images/bulle.svg" },
+    { id: 2, namn: "Kaffe", pris: 32.5, kategori: "dryck", vegetarisk: true, bild: "./images/kaffe.svg" },
+    { id: 3, namn: "Macka", pris: 59, kategori: "lunch", vegetarisk: false, bild: "./images/smorgas.svg" },
 ];
 
 test("filtrera: bara vegetariskt visar endast vegetariska rätter", () => {
@@ -44,7 +44,7 @@ test("totalPris: beräknar priset för rätter", () => {
 
 test("visaKorg: visar totalsumman för korgen", () => {
     const container = document.createElement("div");
-    const korg: KorgRad[] = [{ id: 1, antal: 2 }, { id: 2, antal: 1}];
+    const korg: KorgRad[] = [{ id: 1, antal: 2 }, { id: 2, antal: 1 }];
 
     visaKorg(container, korg, meny, "");
 
@@ -74,10 +74,15 @@ test("visaMeny: bilder som visas i menyn har en alt-text", () => {
 });
 
 test("laddaKorg: hanterar trasig JSON-data", () => {
-    localStorage.setItem("kafe-korg", "{trasig");
-    const resultat = laddaKorg();
+    try {
+        localStorage.setItem("kafe-korg", "{trasig");
+        const resultat = laddaKorg();
 
-    assertEqual(resultat.length, 0);
+        assertEqual(resultat.length, 0);
+    } finally {
+        // Glöm inte rensa localStorage... hehe
+        localStorage.removeItem("kafe-korg");
+    }
 });
 
 test("visaKorg: ska visa rätter även om id i laggTill skickas som string", () => {

@@ -22,22 +22,38 @@ export function visaMeny(container: HTMLElement, meny: Ratt[]): void {
   }
 }
 
-// Visar korgen som en lista, totalsumman och (om det finns) kundens kommentar till köket.
 export function visaKorg(container: HTMLElement, korg: KorgRad[], meny: Ratt[], kommentar: string): void {
-  let html = "<ul>";
+  const ul = document.createElement("ul");
   for (const rad of korg) {
     const ratt = meny.find((r) => r.id === rad.id);
 
     if (ratt) {
-      html += `<li>${rad.antal} × ${ratt.namn} <button type="button" class="ta-bort" data-id="${rad.id}" aria-label="Ta bort ${ratt.namn}">Ta bort</button></li>`;
+      const li = document.createElement("li");
+      li.textContent = `${rad.antal} × ${ratt.namn}`;
+
+      const knapp = document.createElement("button");
+      knapp.type = "button";
+      knapp.className = "ta-bort";
+      knapp.dataset.id = String(rad.id);
+      knapp.setAttribute("aria-label", `Ta bort ${ratt.namn}`);
+      knapp.textContent = "Ta bort";
+
+      li.append(knapp);
+      ul.append(li);
     }
   }
-  html += "</ul>";
-  html += `<p class="summa">Summa: ${formateraPris(totalPris(korg, meny))}</p>`;
+  const pSumma = document.createElement("p");
+  pSumma.className = "summa";
+  pSumma.textContent = `Summa: ${formateraPris(totalPris(korg, meny))}`;
+
+  const element = [ul, pSumma];
   if (kommentar) {
-    html += `<p class="kommentar">Till köket: ${kommentar}</p>`;
+    const pKommentar = document.createElement("p");
+    pKommentar.className = "kommentar";
+    pKommentar.textContent = `Till köket: ${kommentar}`;
+    element.push(pKommentar);
   }
-  container.innerHTML = html;
+  container.replaceChildren(...element);
 }
 
 export function visaStatus(element: HTMLElement, text: string): void {
