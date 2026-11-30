@@ -16,13 +16,15 @@ Tid start: 13:06  Tid slut: 13:15
 Antal buggar jag hittade i omgång 1: 4
 
 ## Omgång 2: läs koden (20 minuter)
-Tid start: ____  Tid slut: ____
+Tid start: 1321  Tid slut: 13:40
 
 | # | Symptom eller misstanke | Fil och rad | Bekräftat med test eller DevTools? | Rättad? |
 |---|---|---|---|---|
-| 1 | | | | |
+| 1 |formateraPris() visar decimaler även för heltal|pris.ts rad 3|console.log(formateraPris(35.00));|Nej|
+| 2 |Ingen alt-text på bilderna|ui.ts rad 9|lighthouse och tittat i kod|Nej|
 
-Antal nya buggar jag hittade i omgång 2:
+
+Antal nya buggar jag hittade i omgång 2: 2
 
 ## Så hittade jag dem (strategi)
 Vilka metoder fungerade bäst? (Rödgröna tester? Console? Network? Läsa koden?)
