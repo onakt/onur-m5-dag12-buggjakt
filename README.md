@@ -69,7 +69,7 @@ Den klagar på att robots.txt inte fungerar som den ska för crawling. Det är i
 
 ### Steg 7. Räkna och reflektera
 
-Fyll i sammanställningen i `docs/buggjakt.md`: hur många hittade du i omgång 1 och hur många i omgång 2. Vilka buggar hade du aldrig hittat utan ett verktyg? Skriv reflektionen.
+Fyll i sammanställningen i `docs/buggjakt.md`: hur många hittade du i omgång 1 och hur många i omgång 2. Vilka buggar hade du aldrig hittat utan ett verktyg? Skriv reflektionen. Fyll i Lighthouse (efter) i steg 6.
 
 ### Steg 8. Fördjupning (frivillig): axe
 
