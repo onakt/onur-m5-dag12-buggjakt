@@ -62,7 +62,7 @@ En bugg, ett test, en commit. Skriv commit-meddelanden som beskriver felet, inte
 | Lighthouse | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|
 |Före|92|91|96|75|
-|Efter|||||
+|Efter|86|100|100|92|
 
 Det som jag åtgärdar och som är billigt är att lägga till meta description och att lägga till alt-text till bilderna.
 Den klagar på att robots.txt inte fungerar som den ska för crawling. Det är inget som vi gått igenom och jag väljer därför att lämna det.
@@ -77,11 +77,11 @@ Installera tillägget *axe DevTools* i Chrome och kör det på appen. Hittar det
 
 ## Kontrollista: så vet du att du är klar
 
-- [ ] Du har hittat och loggat så många buggar du kan (och räknat dem).
-- [ ] Du har gjort båda omgångarna (prova och läsa koden).
-- [ ] Varje bugg du rättat har ett test i `src/tests-egna.ts` som var rött före rättningen.
-- [ ] Alla tester (`src/tests.ts` och `src/tests-egna.ts`) är gröna.
-- [ ] `src/tests.ts` är oförändrad (`git diff src/tests.ts` är tom).
+- [X] Du har hittat och loggat så många buggar du kan (och räknat dem).
+- [X] Du har gjort båda omgångarna (prova och läsa koden).
+- [X] Varje bugg du rättat har ett test i `src/tests-egna.ts` som var rött före rättningen.
+- [X] Alla tester (`src/tests.ts` och `src/tests-egna.ts`) är gröna.
+- [X] `src/tests.ts` är oförändrad (`git diff src/tests.ts` är tom).
 - [ ] Du har kört Lighthouse före och efter och fyllt i tabellen.
 - [ ] Du har bockat av eller förklarat varje punkt i `KVALITETSLISTA.md` för appen.
 - [ ] Du har minst en commit per rättad bugg.

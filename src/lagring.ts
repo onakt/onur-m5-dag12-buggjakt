@@ -7,12 +7,16 @@ export function sparaKorg(korg: KorgRad[]): void {
 }
 
 export function laddaKorg(): KorgRad[] {
-  const text = localStorage.getItem(NYCKEL);
-  if (text === null) {
-    return [];
-  }
   try {
-    return JSON.parse(text);
+    const text = localStorage.getItem(NYCKEL);
+    if (!text) {
+      return [];
+    }
+    const korg = JSON.parse(text);
+    if (!Array.isArray(korg)) {
+      return [];
+    }
+    return korg;
   } catch {
     return [];
   }

@@ -3,30 +3,30 @@
 Gå igenom listan för appen när buggarna är rättade, och igen före redovisningen. Bocka av `[x]` och skriv något kort när du kollat. Ett `[ ]` du inte kan bocka av är en brist att åtgärda eller förklara.
 
 ## 1. Funktion
-- [ ] Alla tester är gröna (`tests.html`).
-- [ ] Varje bugg du rättat har ett eget test som var rött före rättningen.
-- [ ] Appen fungerar när localStorage är tom, och när den innehåller skräp.
-- [ ] Appen fungerar med Network på *Offline* (felmeddelande, inte vit sida).
-- [ ] Appen fungerar med *Slow 3G* (laddar-läge syns).
-- [ ] Inget i Console: inga röda fel, inga gula varningar du inte kan förklara.
+- [X] Alla tester är gröna (`tests.html`).
+- [X] Varje bugg du rättat har ett eget test som var rött före rättningen.
+- [X] Appen fungerar när localStorage är tom, och när den innehåller skräp.
+- [X] Appen fungerar med Network på *Offline* (felmeddelande, inte vit sida).
+- [X] Appen fungerar med *Slow 3G* (laddar-läge syns).
+- [X] Inget i Console: inga röda fel, inga gula varningar du inte kan förklara.
 
 ## 2. Tillgänglighet
-- [ ] Hela appen går att använda med bara tangentbordet (Tab, Enter, Space). Fokus syns hela tiden.
-- [ ] Alla bilder har `alt` (eller `alt=""` om de bara är dekoration).
-- [ ] Alla formulärfält har en synlig `label` kopplad med `for` och `id`.
+- [X] Hela appen går att använda med bara tangentbordet (Tab, Enter, Space). Fokus syns hela tiden.
+- [X] Alla bilder har `alt` (eller `alt=""` om de bara är dekoration).
+- [X] Alla formulärfält har en synlig `label` kopplad med `for` och `id`.
 - [ ] Ändringar som användaren inte ser direkt (status, fel, laddar) ligger i en region med `aria-live` eller `role="status"` / `role="alert"`.
 - [ ] Knappar har en begriplig text eller `aria-label`.
 - [ ] Färgkontrasten är minst 4.5:1 för vanlig text (kontrollera i DevTools eller Lighthouse).
-- [ ] Sidan fungerar vid 200 % zoom utan att innehåll försvinner eller kräver sidscroll.
+- [X] Sidan fungerar vid 200 % zoom utan att innehåll försvinner eller kräver sidscroll.
 
 ## 3. Säkerhet
-- [ ] Ingen `innerHTML` med data som kommer från användare eller nätet.
-- [ ] Inga hemliga nycklar eller lösenord i koden eller historiken (`git log -p` sök på "key", "token").
-- [ ] `.gitignore` finns och innehåller `.env`, `node_modules/` och `*.log`.
+- [X] Ingen `innerHTML` med data som kommer från användare eller nätet.
+- [X] Inga hemliga nycklar eller lösenord i koden eller historiken (`git log -p` sök på "key", "token").
+- [X] `.gitignore` finns och innehåller `.env`, `node_modules/` och `*.log`.
 - [ ] Data från `localStorage` och `fetch` valideras innan den används.
 
 ## 4. Kodkvalitet
-- [ ] Inga `var`, inga `==` (förutom medvetet `== null`).
+- [X] Inga `var`, inga `==` (förutom medvetet `== null`).
 - [ ] Inga magiska tal eller texter som upprepas på flera ställen.
 - [ ] Ingen funktion är längre än omkring 25 rader eller gör mer än en sak.
 - [ ] Inga bortkommenterade kodblock, inga `console.log` kvar för felsökning.
@@ -38,14 +38,15 @@ Kör Lighthouse (F12, fliken Lighthouse, läge *Navigation*, *Mobile*) och fyll 
 
 | Kategori | Poäng före | Poäng efter | Mål |
 |---|---|---|---|
-| Performance |92| | 90+ |
-| Accessibility |91| | 95+ |
-| Best Practices |96| | 95+ |
-| SEO |75| | 90+ |
+| Performance |92|86| 90+ |
+| Accessibility |91|100| 95+ |
+| Best Practices |96|100| 95+ |
+| SEO |75|92| 90+ |
 
 Vad var det viktigaste Lighthouse hittade, och vad gjorde du åt det?
+Jag tror att det var just att bilderna saknade alt-text. Jag löste det genom att lägga till en tom sträng (eftersom bilderna är dekorativa) som alt-text för varje bild.
 
 ## 6. Dokumentation
-- [ ] README förklarar vad appen gör och hur man startar den.
-- [ ] Det står hur man kör testerna.
-- [ ] Planerade val och avvägningar är nedskrivna (`docs/`).
+- [X] README förklarar vad appen gör och hur man startar den.
+- [X] Det står hur man kör testerna.
+- [X] Planerade val och avvägningar är nedskrivna (`docs/`). (Jag har lagt kommentarer i KVALITETSLISTA.md och buggjakt.md)
