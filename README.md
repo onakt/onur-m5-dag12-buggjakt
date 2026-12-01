@@ -82,9 +82,9 @@ Installera tillägget *axe DevTools* i Chrome och kör det på appen. Hittar det
 - [X] Varje bugg du rättat har ett test i `src/tests-egna.ts` som var rött före rättningen.
 - [X] Alla tester (`src/tests.ts` och `src/tests-egna.ts`) är gröna.
 - [X] `src/tests.ts` är oförändrad (`git diff src/tests.ts` är tom).
-- [ ] Du har kört Lighthouse före och efter och fyllt i tabellen.
+- [X] Du har kört Lighthouse före och efter och fyllt i tabellen.
 - [ ] Du har bockat av eller förklarat varje punkt i `KVALITETSLISTA.md` för appen.
-- [ ] Du har minst en commit per rättad bugg.
+- [X] Du har minst en commit per rättad bugg.
 
 ## Tips om du fastnar
 

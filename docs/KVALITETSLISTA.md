@@ -14,16 +14,17 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 - [X] Hela appen går att använda med bara tangentbordet (Tab, Enter, Space). Fokus syns hela tiden.
 - [X] Alla bilder har `alt` (eller `alt=""` om de bara är dekoration).
 - [X] Alla formulärfält har en synlig `label` kopplad med `for` och `id`.
-- [ ] Ändringar som användaren inte ser direkt (status, fel, laddar) ligger i en region med `aria-live` eller `role="status"` / `role="alert"`.
-- [ ] Knappar har en begriplig text eller `aria-label`.
-- [ ] Färgkontrasten är minst 4.5:1 för vanlig text (kontrollera i DevTools eller Lighthouse).
+- [/] Ändringar som användaren inte ser direkt (status, fel, laddar) ligger i en region med `aria-live` eller `role="status"` / `role="alert"`.
+**Kommentar**: Jag har lagt till role="status" och aria-live="polite" för att meddela användaren när en rätt läggs till i korgen. Däremot verkar det inte fungera när jag tar bort en produkt. 
+- [X] Knappar har en begriplig text eller `aria-label`.
+- [X] Färgkontrasten är minst 4.5:1 för vanlig text (kontrollera i DevTools eller Lighthouse).
 - [X] Sidan fungerar vid 200 % zoom utan att innehåll försvinner eller kräver sidscroll.
 
 ## 3. Säkerhet
 - [X] Ingen `innerHTML` med data som kommer från användare eller nätet.
 - [X] Inga hemliga nycklar eller lösenord i koden eller historiken (`git log -p` sök på "key", "token").
 - [X] `.gitignore` finns och innehåller `.env`, `node_modules/` och `*.log`.
-- [ ] Data från `localStorage` och `fetch` valideras innan den används.
+- [X] Data från `localStorage` och `fetch` valideras innan den används.
 
 ## 4. Kodkvalitet
 - [X] Inga `var`, inga `==` (förutom medvetet `== null`).

@@ -12,12 +12,24 @@ export function laddaKorg(): KorgRad[] {
     if (!text) {
       return [];
     }
-    const korg = JSON.parse(text);
+    const korg: unknown = JSON.parse(text);
     if (!Array.isArray(korg)) {
       return [];
     }
-    return korg;
+    return korg.filter(arGiltigKorgRad);
   } catch {
     return [];
   }
+}
+
+function arGiltigKorgRad(rad: unknown): rad is KorgRad {
+  if (typeof rad !== "object" || rad === null) {
+    return false;
+  }
+
+  const r = rad as Record<string, unknown>;
+
+  return (
+    typeof r.id === "number" && typeof r.antal === "number"
+  );
 }
