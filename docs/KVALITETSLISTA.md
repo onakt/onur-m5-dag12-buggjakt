@@ -40,7 +40,7 @@ Kör Lighthouse (F12, fliken Lighthouse, läge *Navigation*, *Mobile*) och fyll 
 
 | Kategori | Poäng före | Poäng efter | Mål |
 |---|---|---|---|
-| Performance |92|86| 90+ |
+| Performance |92|87| 90+ |
 | Accessibility |91|100| 95+ |
 | Best Practices |96|100| 95+ |
 | SEO |75|92| 90+ |

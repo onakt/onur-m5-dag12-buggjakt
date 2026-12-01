@@ -55,4 +55,6 @@ Vissa buggar som jag har listat i tabellerna testas redan i test.ts. Jag har val
 ## Reflektion
 Vilken bugg var svårast att hitta, och varför? Vilken hade du aldrig hittat utan verktyg?
 
+Den svåraste buggen att hitta var hanteringen av ID som skickades som sträng istället för nummer. Det var lite lurigt eftersom koden fungerade i de flesta fall, men kunde ge oväntade resultat när datatyperna inte stämde överens.
 
+Buggen med osäker hantering av användarens kommentar hade jag förmodligen inte upptäckt utan tester och verktyg för att kontrollera hur innehållet renderades i DOM:en. Det blev tydligt hur viktigt det är att testa även sådant som verkar fungera vid första anblicken.
