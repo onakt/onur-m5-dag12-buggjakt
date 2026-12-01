@@ -28,11 +28,12 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 
 ## 4. Kodkvalitet
 - [X] Inga `var`, inga `==` (förutom medvetet `== null`).
-- [ ] Inga magiska tal eller texter som upprepas på flera ställen.
-- [ ] Ingen funktion är längre än omkring 25 rader eller gör mer än en sak.
-- [ ] Inga bortkommenterade kodblock, inga `console.log` kvar för felsökning.
-- [ ] Namnen säger vad sakerna är. Inga `x`, `tmp`, `data2`.
-- [ ] Rena funktioner är skilda från DOM och nätkod.
+- [X] Inga magiska tal eller texter som upprepas på flera ställen.
+- [X] Ingen funktion är längre än omkring 25 rader eller gör mer än en sak.
+- [X] Inga bortkommenterade kodblock, inga `console.log` kvar för felsökning.
+**Kommentar**: Finns ett kodblock i tests-egna.ts som mall, så jag valde att behålla den.
+- [X] Namnen säger vad sakerna är. Inga `x`, `tmp`, `data2`.
+- [X] Rena funktioner är skilda från DOM och nätkod.
 
 ## 5. Prestanda och mätning (Lighthouse)
 Kör Lighthouse (F12, fliken Lighthouse, läge *Navigation*, *Mobile*) och fyll i:

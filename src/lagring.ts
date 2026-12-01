@@ -1,4 +1,5 @@
 import type { KorgRad } from "./typer";
+import { arGiltigKorgRad } from "./validering";
 // Sparar och läser korgen i webbläsarens localStorage, så att den finns kvar efter omladdning.
 const NYCKEL = "kafe-korg";
 
@@ -20,16 +21,4 @@ export function laddaKorg(): KorgRad[] {
   } catch {
     return [];
   }
-}
-
-function arGiltigKorgRad(rad: unknown): rad is KorgRad {
-  if (typeof rad !== "object" || rad === null) {
-    return false;
-  }
-
-  const r = rad as Record<string, unknown>;
-
-  return (
-    typeof r.id === "number" && typeof r.antal === "number"
-  );
 }
