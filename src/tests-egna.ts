@@ -95,3 +95,14 @@ test("visaKorg: ska visa rätter även om id i laggTill skickas som string", () 
     assertEqual(container.innerHTML.includes("1 × Bulle"), true);
     assertEqual(container.innerHTML.includes("Summa: 35"), true);
 });
+
+test("laddaKorg: hanterar objekt istället för array", () => {
+    localStorage.setItem(
+        "kafe-korg",
+        JSON.stringify({ namn: "Bulle" })
+    );
+
+    const resultat = laddaKorg();
+
+    assertEqual(resultat, []);
+});
