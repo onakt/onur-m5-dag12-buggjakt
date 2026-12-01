@@ -59,7 +59,7 @@ test("laggTill: hantera ID som en sträng", () => {
 
     const resultat = laggTill(korg, "1");
 
-    assertEqual(resultat[0].antal, korg[0].antal + 1);
+    assertEqual(resultat, [{ id: 1, antal: 3 }]);
 });
 
 test("visaMeny: bilder som visas i menyn har en alt-text", () => {
@@ -95,19 +95,3 @@ test("visaKorg: ska visa rätter även om id i laggTill skickas som string", () 
     assertEqual(container.innerHTML.includes("1 × Bulle"), true);
     assertEqual(container.innerHTML.includes("Summa: 35"), true);
 });
-
-/* test("visaKorg: visar rätt antal och namn med knappen ta-bort", () => {
-    const container = document.createElement("div");
-    const korg: KorgRad[] = [{ id: 1, antal: 2}];
-    
-    visaKorg(container, korg, meny, "");
-
-    const lista = container.querySelector("ul");
-    const knapp = container.querySelector(".ta-bort");
-    const summa = container.querySelector(".summa");
-
-    assertEqual(lista !== null, true);
-    assertEqual(lista?.textContent?.includes("2 × Bulle"), true);
-    assertEqual(knapp !== null, true);
-    assertEqual(knapp?.getAttribute("data-id"), "1");
-}); */
